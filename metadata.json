@@ -1,0 +1,13 @@
+{
+  "name": "FusionPaint Studio",
+  "description": "Professional creative suite combining drawing, photo editing, and AI-powered tools with a high-performance layer system.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "drawing",
+    "photo-editing",
+    "ai-tools"
+  ]
+}
